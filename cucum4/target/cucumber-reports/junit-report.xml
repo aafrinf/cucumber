@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="64.104" tests="2" skipped="0" failures="0" errors="0">
+<testcase classname="SauceDemo Login Feature" name="Verify login functionality - Example #1.1" time="33.079">
+<system-out><![CDATA[
+Given user is on SauceDemo login page.......................................passed
+When user enters username "aafriniqbal2002@gmail.com" and password "Aafrin@1325".passed
+And clicks on login button..................................................passed
+Then user should see the products page......................................passed
+When user add a product to the cart.........................................passed
+Then the cart badge should be updated.......................................passed
+]]></system-out>
+</testcase>
+<testcase classname="SauceDemo Login Feature" name="Verify login functionality - Example #1.2" time="30.587">
+<system-out><![CDATA[
+Given user is on SauceDemo login page.......................................passed
+When user enters username "zainabbegam042@gmail.com" and password "Iqbal@1212".passed
+And clicks on login button..................................................passed
+Then user should see the products page......................................passed
+When user add a product to the cart.........................................passed
+Then the cart badge should be updated.......................................passed
+]]></system-out>
+</testcase>
+</testsuite>
